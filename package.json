@@ -1,6 +1,6 @@
 {
     "name": "json-variable-substitution",
     "dependencies": {
-        "glob": "7.1.4"
+        "glob": "14.0.6"
     }
 }
